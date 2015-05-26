@@ -12,9 +12,6 @@ Loupe utilises two different ways for tracking your users activity:
 used on every request to enable logging of all interactions that user undertakes.
 2. The JavaScript agents generate a unique id, Agent Session Id, on creation and provide that id on every message, or error, that they log.
 
-__*NOTE:*__ if you are in the EU then you are most likely to need to advise users your site uses cookies as the Loupe cookie effectively falls under the category of
-tracking cookies.
-
 The combination of these two ids allows you to:
 
 * link all interactions a user performs in a "session" (where session is until the browser/tab is closed)
