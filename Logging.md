@@ -47,7 +47,7 @@ paramters as you wish.
 
 In general any parameters you do not supply will be set to null and details will not be logged on the server when it receives the message.
 
-To log a message you call the appropriate method providing the information you wish to log e.g. (examples from [[Native Agent|Loupe Native Agent.md]])
+To log a message you call the appropriate method providing the information you wish to log e.g. (examples from [[Native Agent|Loupe JavaScript Agent.md]])
 
 * Logging startup up of client - `loupe.information("Client","Startup")`
 * Logging details of validation failure - `loupe.warning("Client","Invalid Address","User entered invalid address: {0}","I live here")`

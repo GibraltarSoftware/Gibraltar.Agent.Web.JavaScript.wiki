@@ -6,7 +6,7 @@ log messages from your JavaScript client script in Loupe.
 These agents provide additonal functionality allowing you to correlate the actions your user performs client side with the corresponding
 server side processing.
 
-Currently Loupe supports 2 different JavaScript agents: [[a native JavaScript agent|Loupe Native Agent.md]] and an [[Angular 1.x agent|Loupe Angular Agent.md]].
+Currently Loupe supports 2 different JavaScript agents: [[a native JavaScript agent|Loupe JavaScript Agent.md]] and an [[Angular 1.x agent|Loupe Angular Agent.md]].
 
 The agents are nearly identical the only difference at present is that the Angular agent doesn't support CORS by default whereas the native agent will
 work with CORS.
