@@ -11,7 +11,7 @@ and take details of the exception and log them to the server.
 
 ## Logging
 
-See [[Logging|Logging.md]] for details on the methods available to log and details on how to log.
+See [[Logging|Logging]] for details on the methods available to log and details on how to log.
 
 ## Services
 
@@ -40,7 +40,7 @@ Wraps [platform.js](https://github.com/bestiejs/platform.js) and provides access
 As well as the services the agent also exposes a couple of loupe specific "objects":
 
 1. logMessageSeverity - an object literial for specifying the serverity on a log messate
-2. MethodSourceInfo - object to record where a message was logged from see [[MethodSourceInfo|MethodSourceInfo.md]]
+2. MethodSourceInfo - object to record where a message was logged from see [[MethodSourceInfo|MethodSourceInfo]]
 
 Both of these are accessed via the logService e.g. `logService.write(logService.logMessageSeverity.Verbose,"My Category", "My Caption")` and 
 `var info = new logService.MethodSourceInfo("app.js")`

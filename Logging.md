@@ -37,7 +37,7 @@ An Exception object to attach to this log message.
 #### details
 A JSON or XML document (as a string) holding any additional information you may want to include. 
 #### methodSourceInfo
-A [[loupe.MethodSourceInfo|MethodSourceInfo.md]] object that holds details on file, method, etc where the log message was called from
+A [[loupe.MethodSourceInfo|MethodSourceInfo]] object that holds details on file, method, etc where the log message was called from
 
 
 ## Logging a message
@@ -47,7 +47,7 @@ paramters as you wish.
 
 In general any parameters you do not supply will be set to null and details will not be logged on the server when it receives the message.
 
-To log a message you call the appropriate method providing the information you wish to log e.g. (examples from [[Native Agent|Loupe JavaScript Agent.md]])
+To log a message you call the appropriate method providing the information you wish to log e.g. (examples from [[Native Agent|Loupe JavaScript Agent]])
 
 * Logging startup up of client - `loupe.information("Client","Startup")`
 * Logging details of validation failure - `loupe.warning("Client","Invalid Address","User entered invalid address: {0}","I live here")`

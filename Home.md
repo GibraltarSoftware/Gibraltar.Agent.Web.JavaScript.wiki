@@ -6,7 +6,7 @@ log messages from your JavaScript client script in Loupe.
 These agents provide additonal functionality allowing you to correlate the actions your user performs client side with the corresponding
 server side processing.
 
-Currently Loupe supports 2 different JavaScript agents: [[a native JavaScript agent|Loupe JavaScript Agent.md]] and an [[Angular 1.x agent|Loupe Angular Agent.md]].
+Currently Loupe supports 2 different JavaScript agents: [[a native JavaScript agent|Loupe JavaScript Agent]] and an [[Angular 1.x agent|Loupe Angular Agent]].
 
 The agents are nearly identical the only difference at present is that the Angular agent doesn't support CORS by default whereas the native agent will
 work with CORS.
@@ -19,7 +19,7 @@ The agents are self contained scripts which have no external dependencies making
 ## Client machine details
 
 As a default each request sent to the server, be it a normal message or due to an exception, will contain information on the users machine that is available
-to the browser see [[here|Client Information.md]] for details on information that is available.
+to the browser see [[here|Client Information]] for details on information that is available.
 
 We using a slightly modified version of [platform.js](https://github.com/bestiejs/platform.js) to enable us to embed the functionality withing the agent and
 ensure no clash between the agent and your site if you happen to be using platform.js as well.
@@ -46,7 +46,7 @@ user makes.
 
 To better enable this understanding the agent has ability to track a users session allowing you to see what is happening between client and server.
 
-Find more information [[here|Session Tracking.md]] which explains what Loupe does.
+Find more information [[here|Session Tracking]] which explains what Loupe does.
 
 
 ## Ensuring log message delivery

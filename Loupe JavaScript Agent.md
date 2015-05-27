@@ -14,7 +14,7 @@ indicate it has handled the error and it will then be passed onto whatever funct
 
 ## Logging
 
-See [[Logging|Logging.md]] for details on the methods available to log and details on how to log.
+See [[Logging|Logging]] for details on the methods available to log and details on how to log.
 
 
 ## COR support
